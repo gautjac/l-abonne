@@ -1,0 +1,85 @@
+name: LAbonne
+options:
+  bundleIdPrefix: com.jac
+  developmentLanguage: fr
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    # Swift 5 language mode: the toolchain still builds the SwiftData / Observation APIs
+    # we lean on, but without strict concurrency we sidestep actor-isolation churn in a
+    # small local app. (Matches the rest of the Atelier native stack.)
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    # Jac's personal Apple ID team — a stable identifier keeps the code signature steady.
+    DEVELOPMENT_TEAM: 9WZ66DZ69J
+    CODE_SIGN_STYLE: Automatic
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  LAbonne:
+    type: application
+    platform: iOS
+    sources:
+      - path: LAbonne
+    info:
+      path: LAbonne/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: L'Abonné
+        CFBundleName: LAbonne
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSHumanReadableCopyright: "© 2026 Jacques Gautreau"
+        CFBundleDevelopmentRegion: fr
+        CFBundleLocalizations: [fr, en]
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        # Receipt capture: camera for photographing a paper receipt, photo library for a
+        # confirmation screenshot. FR-first usage strings.
+        NSCameraUsageDescription: "L'Abonné photographie un reçu ou une confirmation d'abonnement pour en lire le service, le montant et la date de renouvellement."
+        NSPhotoLibraryUsageDescription: "Choisis une capture d'écran de confirmation et L'Abonné en lira les détails de l'abonnement pour pré-remplir la fiche."
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LAbonne
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  LAbonneTests:
+    type: bundle.unit-test
+    # Pure-logic tests: cadence normalization (monthly-equivalent / annual totals),
+    # renewal roll-forward, the receipt-parse decoding from a forced tool_use payload.
+    platform: iOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: LAbonne
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LAbonne.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  LAbonne:
+    build:
+      targets:
+        LAbonne: all
+        LAbonneTests: [test]
+    run:
+      config: Debug
+    test:
+      targets:
+        - LAbonneTests
+    archive:
+      config: Release

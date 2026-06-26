@@ -1,0 +1,560 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0375BAD238D6D3ECEBBBD1F0 /* Subscription.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0EA66C59E24CCF0117DA50F /* Subscription.swift */; };
+		042BBB5E5B995A5A10A37441 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 832D8A116EE089BCACDA2CDE /* Assets.xcassets */; };
+		0BEDBBD901E82BDE0181DE39 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F66C584EEF83A1DAA2D4F485 /* RootView.swift */; };
+		14ED877D55E091CCC013D934 /* RenewalNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95449DDED33AF360FEDEE182 /* RenewalNotifier.swift */; };
+		15F30E4481B3A11AC697663C /* LAbonneTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C0821D0FABCCB3D7DC5D892 /* LAbonneTests.swift */; };
+		194855F33F1806B0378B463A /* EditSubscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697EA9177E02A2C516A97738 /* EditSubscriptionView.swift */; };
+		318FDBDD14873A44E6A9A1B2 /* Cadence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1B95B00D8A29E033161F99 /* Cadence.swift */; };
+		33CD6D73B9F66EAC5D82771E /* ReceiptParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72D860F0CA65256AA60D7933 /* ReceiptParser.swift */; };
+		34B1C4625596BD490BC95613 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ADD63749DFC009147B56D4D /* SettingsView.swift */; };
+		3769B244C11176033D19D922 /* SubscriptionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 914E63E2D370B62C3F8C1C5A /* SubscriptionsView.swift */; };
+		3B04138104D6115C86BEF915 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D4E772E181CEA8FBAB3BB08 /* DashboardView.swift */; };
+		4E5F4D429154761C9649C5FB /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC7695ADCBF8F8D567FCA75C /* Dashboard.swift */; };
+		544B23F9241E2237A0106A98 /* Money.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BF1A120C257F7ECC9B8C4F /* Money.swift */; };
+		5A7FD7384708F40E5A1F005F /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADD504C467CF7DE8F3A12BB0 /* Store.swift */; };
+		69DDBA5EDE30D2B345AD32EC /* Lang.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33E2E373325BC73028C84F31 /* Lang.swift */; };
+		76C9C2F51C47E99FCE977B66 /* ImageWork.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E0E05581E8075781A4D623 /* ImageWork.swift */; };
+		7894F3DEF400F3F61C19016F /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8646DE695CAB5F8BA1B712 /* Keychain.swift */; };
+		926B8B35C1456AB0C5E98B1B /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97C9E66A430DBAA2867690EB /* Log.swift */; };
+		98509E9A78836CFAD489CC2B /* LAbonneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF546F949ABDCBD978D8E766 /* LAbonneApp.swift */; };
+		BA0DADF955FCCEBF5FEC4B17 /* AddSubscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D588145DB2F47A218ECC774F /* AddSubscriptionView.swift */; };
+		C5DDD836FCC6242575D0964A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 030C507C1013E5F9783BDC1C /* Theme.swift */; };
+		D8838F9C685116A6CEB02EE5 /* SubscriptionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D8CE68C7018DB057E46C4AE /* SubscriptionDetailView.swift */; };
+		E7B74843E8F3296C47C4BFF7 /* PhotoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3441CA2B27F531E80B172F55 /* PhotoPicker.swift */; };
+		FB57A15F9D4506CFF7AE2F11 /* SubscriptionForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570F22B3353D2F6E929063B0 /* SubscriptionForm.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		619EF104DEA816A4377CEE92 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 21909C9038D5F09BBF9BFC7B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73D59EC85A438A8CBFCDB0E9;
+			remoteInfo = LAbonne;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		030C507C1013E5F9783BDC1C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		0ADD63749DFC009147B56D4D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		0C0821D0FABCCB3D7DC5D892 /* LAbonneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LAbonneTests.swift; sourceTree = "<group>"; };
+		33E2E373325BC73028C84F31 /* Lang.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lang.swift; sourceTree = "<group>"; };
+		3441CA2B27F531E80B172F55 /* PhotoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPicker.swift; sourceTree = "<group>"; };
+		3D8CE68C7018DB057E46C4AE /* SubscriptionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionDetailView.swift; sourceTree = "<group>"; };
+		570F22B3353D2F6E929063B0 /* SubscriptionForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionForm.swift; sourceTree = "<group>"; };
+		697EA9177E02A2C516A97738 /* EditSubscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditSubscriptionView.swift; sourceTree = "<group>"; };
+		6A7BA9271E6ADF5F2692A6EA /* LAbonne.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LAbonne.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		72D860F0CA65256AA60D7933 /* ReceiptParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptParser.swift; sourceTree = "<group>"; };
+		7D1B95B00D8A29E033161F99 /* Cadence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cadence.swift; sourceTree = "<group>"; };
+		832D8A116EE089BCACDA2CDE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8B8646DE695CAB5F8BA1B712 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		914E63E2D370B62C3F8C1C5A /* SubscriptionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionsView.swift; sourceTree = "<group>"; };
+		95449DDED33AF360FEDEE182 /* RenewalNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenewalNotifier.swift; sourceTree = "<group>"; };
+		97C9E66A430DBAA2867690EB /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		9D4E772E181CEA8FBAB3BB08 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A0EA66C59E24CCF0117DA50F /* Subscription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Subscription.swift; sourceTree = "<group>"; };
+		A1E0E05581E8075781A4D623 /* ImageWork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageWork.swift; sourceTree = "<group>"; };
+		A622FCFBA386C0B36E439C69 /* LAbonneTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LAbonneTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADD504C467CF7DE8F3A12BB0 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		AE04A8BF397444D2455418B0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AF546F949ABDCBD978D8E766 /* LAbonneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LAbonneApp.swift; sourceTree = "<group>"; };
+		C9BF1A120C257F7ECC9B8C4F /* Money.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Money.swift; sourceTree = "<group>"; };
+		CC7695ADCBF8F8D567FCA75C /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		D588145DB2F47A218ECC774F /* AddSubscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSubscriptionView.swift; sourceTree = "<group>"; };
+		F66C584EEF83A1DAA2D4F485 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		32B46D07EE620DEBADDFC774 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				832D8A116EE089BCACDA2CDE /* Assets.xcassets */,
+				AE04A8BF397444D2455418B0 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		59535A6B129D6BE9F03FD8DE /* Util */ = {
+			isa = PBXGroup;
+			children = (
+				A1E0E05581E8075781A4D623 /* ImageWork.swift */,
+				33E2E373325BC73028C84F31 /* Lang.swift */,
+				97C9E66A430DBAA2867690EB /* Log.swift */,
+				C9BF1A120C257F7ECC9B8C4F /* Money.swift */,
+				3441CA2B27F531E80B172F55 /* PhotoPicker.swift */,
+			);
+			path = Util;
+			sourceTree = "<group>";
+		};
+		84FCF875D9455D6A094F365E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D588145DB2F47A218ECC774F /* AddSubscriptionView.swift */,
+				9D4E772E181CEA8FBAB3BB08 /* DashboardView.swift */,
+				697EA9177E02A2C516A97738 /* EditSubscriptionView.swift */,
+				0ADD63749DFC009147B56D4D /* SettingsView.swift */,
+				3D8CE68C7018DB057E46C4AE /* SubscriptionDetailView.swift */,
+				570F22B3353D2F6E929063B0 /* SubscriptionForm.swift */,
+				914E63E2D370B62C3F8C1C5A /* SubscriptionsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8C2F506FB8BD1E63260F8E46 = {
+			isa = PBXGroup;
+			children = (
+				B3139C1113226466B78FCBB4 /* LAbonne */,
+				A48011AE163701F6D58E2A2A /* Tests */,
+				A0CA19CF2B759AB22F8FAD84 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9A283B0461FD80EBE848EBB0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AF546F949ABDCBD978D8E766 /* LAbonneApp.swift */,
+				F66C584EEF83A1DAA2D4F485 /* RootView.swift */,
+				030C507C1013E5F9783BDC1C /* Theme.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A0CA19CF2B759AB22F8FAD84 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6A7BA9271E6ADF5F2692A6EA /* LAbonne.app */,
+				A622FCFBA386C0B36E439C69 /* LAbonneTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A48011AE163701F6D58E2A2A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0C0821D0FABCCB3D7DC5D892 /* LAbonneTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		B3139C1113226466B78FCBB4 /* LAbonne */ = {
+			isa = PBXGroup;
+			children = (
+				F1B7AA0044B56C6717527A5B /* AI */,
+				9A283B0461FD80EBE848EBB0 /* App */,
+				D21A8F25117D2047594FE3F9 /* Model */,
+				E5A0426DB91695313028CFB8 /* Notifications */,
+				32B46D07EE620DEBADDFC774 /* Resources */,
+				59535A6B129D6BE9F03FD8DE /* Util */,
+				84FCF875D9455D6A094F365E /* Views */,
+			);
+			path = LAbonne;
+			sourceTree = "<group>";
+		};
+		D21A8F25117D2047594FE3F9 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				7D1B95B00D8A29E033161F99 /* Cadence.swift */,
+				CC7695ADCBF8F8D567FCA75C /* Dashboard.swift */,
+				ADD504C467CF7DE8F3A12BB0 /* Store.swift */,
+				A0EA66C59E24CCF0117DA50F /* Subscription.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		E5A0426DB91695313028CFB8 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				95449DDED33AF360FEDEE182 /* RenewalNotifier.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		F1B7AA0044B56C6717527A5B /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				8B8646DE695CAB5F8BA1B712 /* Keychain.swift */,
+				72D860F0CA65256AA60D7933 /* ReceiptParser.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		73D59EC85A438A8CBFCDB0E9 /* LAbonne */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5CB5CC4FC65794277EE3E59E /* Build configuration list for PBXNativeTarget "LAbonne" */;
+			buildPhases = (
+				256242FED20D4FF421A33C9E /* Sources */,
+				546980F9961EFBD477779061 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LAbonne;
+			packageProductDependencies = (
+			);
+			productName = LAbonne;
+			productReference = 6A7BA9271E6ADF5F2692A6EA /* LAbonne.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DAB7802C29DA80764D3A084F /* LAbonneTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 62D6D05F547D65352072E1F5 /* Build configuration list for PBXNativeTarget "LAbonneTests" */;
+			buildPhases = (
+				76560606D70834B1CE4D93FA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				843DB933B184830E4296629B /* PBXTargetDependency */,
+			);
+			name = LAbonneTests;
+			packageProductDependencies = (
+			);
+			productName = LAbonneTests;
+			productReference = A622FCFBA386C0B36E439C69 /* LAbonneTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		21909C9038D5F09BBF9BFC7B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					73D59EC85A438A8CBFCDB0E9 = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+					DAB7802C29DA80764D3A084F = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = FB16EAB2F9B6447EF9FE3941 /* Build configuration list for PBXProject "LAbonne" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				fr,
+			);
+			mainGroup = 8C2F506FB8BD1E63260F8E46;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A0CA19CF2B759AB22F8FAD84 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				73D59EC85A438A8CBFCDB0E9 /* LAbonne */,
+				DAB7802C29DA80764D3A084F /* LAbonneTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		546980F9961EFBD477779061 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				042BBB5E5B995A5A10A37441 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		256242FED20D4FF421A33C9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA0DADF955FCCEBF5FEC4B17 /* AddSubscriptionView.swift in Sources */,
+				318FDBDD14873A44E6A9A1B2 /* Cadence.swift in Sources */,
+				4E5F4D429154761C9649C5FB /* Dashboard.swift in Sources */,
+				3B04138104D6115C86BEF915 /* DashboardView.swift in Sources */,
+				194855F33F1806B0378B463A /* EditSubscriptionView.swift in Sources */,
+				76C9C2F51C47E99FCE977B66 /* ImageWork.swift in Sources */,
+				7894F3DEF400F3F61C19016F /* Keychain.swift in Sources */,
+				98509E9A78836CFAD489CC2B /* LAbonneApp.swift in Sources */,
+				69DDBA5EDE30D2B345AD32EC /* Lang.swift in Sources */,
+				926B8B35C1456AB0C5E98B1B /* Log.swift in Sources */,
+				544B23F9241E2237A0106A98 /* Money.swift in Sources */,
+				E7B74843E8F3296C47C4BFF7 /* PhotoPicker.swift in Sources */,
+				33CD6D73B9F66EAC5D82771E /* ReceiptParser.swift in Sources */,
+				14ED877D55E091CCC013D934 /* RenewalNotifier.swift in Sources */,
+				0BEDBBD901E82BDE0181DE39 /* RootView.swift in Sources */,
+				34B1C4625596BD490BC95613 /* SettingsView.swift in Sources */,
+				5A7FD7384708F40E5A1F005F /* Store.swift in Sources */,
+				0375BAD238D6D3ECEBBBD1F0 /* Subscription.swift in Sources */,
+				D8838F9C685116A6CEB02EE5 /* SubscriptionDetailView.swift in Sources */,
+				FB57A15F9D4506CFF7AE2F11 /* SubscriptionForm.swift in Sources */,
+				3769B244C11176033D19D922 /* SubscriptionsView.swift in Sources */,
+				C5DDD836FCC6242575D0964A /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76560606D70834B1CE4D93FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15F30E4481B3A11AC697663C /* LAbonneTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		843DB933B184830E4296629B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73D59EC85A438A8CBFCDB0E9 /* LAbonne */;
+			targetProxy = 619EF104DEA816A4377CEE92 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		06F906712339807951DACA05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LAbonne.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LAbonne.app/LAbonne";
+			};
+			name = Release;
+		};
+		922A61DFFF0E886A749F38E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LAbonne.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LAbonne.app/LAbonne";
+			};
+			name = Debug;
+		};
+		C31490B5FA048087779DC09C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CA88BF36A44C051A3381BF49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LAbonne/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LAbonne;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DDD580F7DEF4606CA4B5D139 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F8E120DB350362196883E633 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LAbonne/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LAbonne;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5CB5CC4FC65794277EE3E59E /* Build configuration list for PBXNativeTarget "LAbonne" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8E120DB350362196883E633 /* Debug */,
+				CA88BF36A44C051A3381BF49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		62D6D05F547D65352072E1F5 /* Build configuration list for PBXNativeTarget "LAbonneTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				922A61DFFF0E886A749F38E1 /* Debug */,
+				06F906712339807951DACA05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FB16EAB2F9B6447EF9FE3941 /* Build configuration list for PBXProject "LAbonne" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDD580F7DEF4606CA4B5D139 /* Debug */,
+				C31490B5FA048087779DC09C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 21909C9038D5F09BBF9BFC7B /* Project object */;
+}
